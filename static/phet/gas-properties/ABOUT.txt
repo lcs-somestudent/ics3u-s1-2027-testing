@@ -1,0 +1,7 @@
+Gas Properties 1.1.12
+
+Simulation by PhET Interactive Simulations, University of Colorado Boulder, licensed under CC BY-NC 4.0 (https://phet.colorado.edu).
+
+Licence: CC BY-NC 4.0, https://creativecommons.org/licenses/by-nc/4.0/
+Terms: https://phet.colorado.edu/en/licensing
+Downloaded from https://phet.colorado.edu/sims/html/gas-properties/1.1.12/gas-properties_all.html on 2026-12-16 and carried unchanged.
